@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+
+# Internal / not part of the talk
+memory/
+enforceshield-talk-handover.md
+slides-augmented.md
+slide-sample.md
+
+# Generated exports
+*.pdf
